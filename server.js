@@ -18,7 +18,6 @@ app.use("/memory", memoryRouter);
 app.use("/execute", executeRouter);
 app.use("/terminal", terminalRouter);
 app.use("/tool", toolRouter);
-app.use("/manual", require("./manual"));
 
 app.get("/", (req, res) => {
   res.json({
